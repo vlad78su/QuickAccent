@@ -1,0 +1,7 @@
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\bin\Release\QuickAccent.exe
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\bin\Release\QuickAccent.pdb
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\obj\x86\Release\QuickAccent.AccentForm.resources
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\obj\x86\Release\QuickAccent.Properties.Resources.resources
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\obj\x86\Release\QuickAccent.csproj.GenerateResource.Cache
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\obj\x86\Release\QuickAccent.exe
+c:\users\vlad78su\documents\visual studio 2010\Projects\QuickAccent\QuickAccent\obj\x86\Release\QuickAccent.pdb
